@@ -12,7 +12,7 @@
 * Linux 내 디스크 블록 상태 확인(메모리 부족)
 <img src="hhttps://user-images.githubusercontent.com/107388110/193516208-f71f9fba-b4a2-4252-8c62-72cff33953c8.png">
 
-* 8G -> 32G 볼륨 사이즈 증가
+* **8G -> 32G 볼륨 사이즈 증가**
 <img src="https://user-images.githubusercontent.com/107388110/193516169-208e252d-8028-49cf-a509-d21ba99081f6.png">
 <img src="https://user-images.githubusercontent.com/107388110/193516183-20c37b99-4188-46c8-a3ae-78afc1033fb5.png">
 <img src="https://user-images.githubusercontent.com/107388110/193516201-3e449d8f-bead-47a7-b7e9-fa2517f56728.png">

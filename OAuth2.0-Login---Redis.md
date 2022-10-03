@@ -25,5 +25,5 @@
 **redis 사용 시**
 <img src = "https://user-images.githubusercontent.com/107388110/193568890-47366bb9-6924-40c4-93a9-fce238d08713.PNG">
 <br/>
-* **redis 미사용 시 **
+**redis 미사용 시**
 <img src = "https://user-images.githubusercontent.com/107388110/193568908-014fbbbc-8d49-45be-a29e-035cd25da13f.png">

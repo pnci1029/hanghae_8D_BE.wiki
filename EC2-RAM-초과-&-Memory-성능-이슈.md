@@ -5,7 +5,7 @@
 1. git action에 잘못된 프로젝트인가? -> ❌
 2. Jasypt 복호화가 실패하였는가? -> ❌
 3. EC2 Codedeploy, git action 빌드 프로젝트 내용 확인 -> ❌
-4. Linux 환경에서 log를 통한 확인을 위해 프로젝트를 직접 빌드함 \n
+4. Linux 환경에서 log를 통한 확인을 위해 프로젝트를 직접 빌드함 ✅
 -> Error message 확인('No space left on device')
 
 # 해결과정

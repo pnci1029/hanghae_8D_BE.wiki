@@ -11,10 +11,10 @@
 
 # 도입 이후 이슈 사항
 * 고용량의 원본 이미지를 그대로 S3 서버에 업로드시 서버 과부하 및 과대용량 상황 발생
-<img width="150" alt="originalImage" src="https://user-images.githubusercontent.com/107388110/193525615-5d6ad6eb-87e5-429a-8427-b829ecd9f089.png">
+<img width="300" alt="originalImage" src="https://user-images.githubusercontent.com/107388110/193525615-5d6ad6eb-87e5-429a-8427-b829ecd9f089.png">
 * 
 
 # 해결과정
 1. 사이즈만 리사이징을 진행하여 1/10 가량의 압축 효과 발생(**7.2MB → 699.8KB**)
 2. 이미지 crop을 통해 썸네일 크기의 이미지 response(**7.2Mb → 27.7KB**)
-<img width="200" alt="resize crop" src="https://user-images.githubusercontent.com/107388110/193525911-233a0341-5373-40e3-9296-3a48b292ce3b.png">
+<img width="1000" alt="resize crop" src="https://user-images.githubusercontent.com/107388110/193525911-233a0341-5373-40e3-9296-3a48b292ce3b.png">

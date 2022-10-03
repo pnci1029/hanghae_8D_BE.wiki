@@ -19,7 +19,7 @@
 2. response body에 담겨있는 유저의 정보를 JsonNode 형식으로 변환하여 유저 정보 획득 그 후, 유저 정보중 고유값(email)을 활용하여 JWT형식의 accessToken, refreshToken 만들어서 사용
 3. redis를 활용하여 refreshToken 저장하여 속도 개선
 
-* 하지만, 서비스 배포 이후 Linux 환경 설정을 통해 속도 문제를 해결하여 redis는 이후 서비스 특성상 활용하지 않음 \n
+* 하지만, 서비스 배포 이후 Linux 환경 설정을 통해 속도 문제를 해결하여 redis는 이후 서비스 특성상 활용하지 않음 <\n>
 **redis 사용 시**
 <img src = "https://user-images.githubusercontent.com/107388110/193568890-47366bb9-6924-40c4-93a9-fce238d08713.PNG">
 **redis 미사용 시 **

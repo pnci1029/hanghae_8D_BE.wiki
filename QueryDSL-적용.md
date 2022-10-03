@@ -9,8 +9,8 @@
 # 기술적 의사결정
 1. 유지보수에 유리함
 2. 에러 발생 시 JPQSL의 경우 String 형태의 개발자의 의존적이지만 QeuryDSL은 Type-check가 직접적으로 확인이 가능함
-<img src="https://user-images.githubusercontent.com/107388110/193530234-8b9d7278-f0d4-42d1-bbda-2d6414b29927.png">
-<img src="https://user-images.githubusercontent.com/107388110/193525615-5d6ad6eb-87e5-429a-8427-b829ecd9f089.png">
+<img width="300" src="https://user-images.githubusercontent.com/107388110/193530234-8b9d7278-f0d4-42d1-bbda-2d6414b29927.png">
+<img src="https://user-images.githubusercontent.com/107388110/193530248-b13a4fd4-eb14-4c56-af34-f2290902fd88.png">
 
 3. Runtime Error가 아닌 Compile 단계에서 에러를 처리할 수 있어서 후속 조치에 대한 risk 방지가 용이함
 

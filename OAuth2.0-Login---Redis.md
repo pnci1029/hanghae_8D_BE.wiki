@@ -22,8 +22,8 @@
 * 하지만, 서비스 배포 이후 Linux 환경 설정을 통해 속도 문제를 해결하여 redis는 이후 서비스 특성상 활용하지 않음
 
 <br/>
-**redis 사용 시**
+redis 사용 시
 <img src = "https://user-images.githubusercontent.com/107388110/193568890-47366bb9-6924-40c4-93a9-fce238d08713.PNG">
 <br/>
-**redis 미사용 시**
+redis 미사용 시
 <img src = "https://user-images.githubusercontent.com/107388110/193568908-014fbbbc-8d49-45be-a29e-035cd25da13f.png">

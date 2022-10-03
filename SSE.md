@@ -17,16 +17,16 @@
 # 해결과정
 1. @Async 어노테이션 활용해서 비동기 처리
 - 댓글이 달림과 동시에 알림과 메일이 발송되어야하기 때문에 mail, notification service단에 비동기처리를 해주었음
-<img = "https://user-images.githubusercontent.com/107388110/193526574-0e801b2f-1b13-4332-bd55-bb837345613b.PNG">
-<img = "https://user-images.githubusercontent.com/107388110/193526594-55bae257-dd2f-42cf-bf02-368c5809245c.PNG">
+<img src= "https://user-images.githubusercontent.com/107388110/193526574-0e801b2f-1b13-4332-bd55-bb837345613b.PNG">
+<img src= "https://user-images.githubusercontent.com/107388110/193526594-55bae257-dd2f-42cf-bf02-368c5809245c.PNG">
 
 2.  Notification table에 Embedded를 사용하지 않고 직접 column을 주입하는 방법으로 변경
 
 - 하지만 1번째 알림과 메일이 발송되고 2번째 알림과 메일은 계속해서 proxy & nullpoint 등의 에러가 발생함
 - ThreadPoolExecutor 활용하여 쓰레드풀을 커스텀하여 생성하여 해결
-<img = "https://user-images.githubusercontent.com/107388110/193526612-149ddd5f-131d-49f2-8987-b974f55369d0.PNG">
+<img src= "https://user-images.githubusercontent.com/107388110/193526612-149ddd5f-131d-49f2-8987-b974f55369d0.PNG">
 
 3. 요청에 대한 응답속도가 느리거나 단방향 통신 속도의 문제라고 생각하여 해당 reference를 확인하던 중 접근 방식에 대한 문제가 Nginx 프록시 서버쪽에 있다고 생각하고 접근함
 - HTTP/1.1 을 프록시에 사용할 수 없는 경우에는 요청값에 관계없이 본문이 버퍼링 될 수 있다는 사실을 확인 → proxy_buffering off 옵션을 추가함
 
-<img = "https://user-images.githubusercontent.com/107388110/193526622-ed17c39a-d53e-43b4-96fd-f4e190d5f09e.PNG">
+<img src= "https://user-images.githubusercontent.com/107388110/193526622-ed17c39a-d53e-43b4-96fd-f4e190d5f09e.PNG">
